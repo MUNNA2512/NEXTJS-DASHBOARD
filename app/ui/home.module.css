@@ -1,0 +1,7 @@
+.shape {
+  background: #0070f3; /* indigo */
+  height: 64px;
+  display: flex;
+  align-items: center;
+  padding-left: 24px;
+}
